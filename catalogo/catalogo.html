@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#00091F">
+
+    <title>Catálogo | Riograndense Implementos</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+     <link rel="icon" type="image/png" href="../images/logo.png">
+</head>
+
+<body>
+
+    <header class="catalog-header">
+
+        <a href="../index.html" class="catalog-back">
+            Voltar ao site
+        </a>
+
+        <div class="catalog-header-content">
+
+            <span class="catalog-label">
+                CATÁLOGO DE PRODUTOS
+            </span>
+
+            <h1 id="catalog-title">
+                Implementos
+            </h1>
+
+            <p id="catalog-description">
+                Conheça nossos modelos.
+            </p>
+
+        </div>
+
+    </header>
+
+    <main class="catalog-main">
+
+        <div class="catalog-toolbar">
+
+            <a href="../index.html#produtos" class="catalog-return">
+                ← Todos os implementos
+            </a>
+
+            <span id="catalog-count"></span>
+
+        </div>
+
+        <section id="catalog-models" class="catalog-grid">
+
+        </section>
+
+        <section id="catalog-empty" class="catalog-empty" hidden>
+
+            <h2>Modelos em atualização</h2>
+
+            <p>
+                Estamos atualizando as informações deste implemento.
+                Entre em contato com nossa equipe para conhecer os modelos disponíveis.
+            </p>
+
+            <a href="../index.html#orcamento" class="btn-primary">
+                Solicitar informações
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL DE DETALHES -->
+
+    <div id="model-modal" class="model-modal">
+
+        <div class="model-modal-backdrop"></div>
+
+        <div class="model-modal-content">
+
+            <button class="model-modal-close" aria-label="Fechar">
+                &times;
+            </button>
+
+            <div class="model-details">
+
+                <div class="model-gallery">
+
+                    <div class="model-image-container">
+
+                        <button class="model-image-prev">
+                            ‹
+                        </button>
+
+                        <img
+                            id="model-main-image"
+                            src=""
+                            alt=""
+                        >
+
+                        <button class="model-image-next">
+                            ›
+                        </button>
+
+                    </div>
+
+                    <div id="model-thumbnails" class="model-thumbnails"></div>
+
+                </div>
+
+                <div class="model-information">
+
+                    <span id="model-category" class="model-category"></span>
+
+                    <h2 id="model-title"></h2>
+
+                    <p id="model-description"></p>
+
+                    <div class="model-specifications">
+
+                        <h3>Especificações técnicas</h3>
+
+                        <div id="model-specifications-list"></div>
+
+                    </div>
+
+                    <div id="model-manual-container" class="model-manual" hidden>
+
+                        <h3>Manual técnico</h3>
+
+                        <a
+                            id="model-manual-link"
+                            href=""
+                            target="_blank"
+                        >
+                            Visualizar manual PDF
+                        </a>
+
+                    </div>
+
+                    <a
+                        id="model-budget-button"
+                        href="#"
+                        class="model-budget-button"
+                    >
+                        Solicitar orçamento
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../js/produtos.js"></script>
+    <script src="../js/catalogo.js"></script>
+
+</body>
+
+</html>
