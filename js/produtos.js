@@ -282,13 +282,100 @@ const produtos = {
         descricao: "Implementos para transporte de cargas com cobertura lonada.",
         modelos: [
              {
-                id: "",
-                nome: "",
-                descricao: "",
-                imagens: [],
+                id: "bitremlonado12400",
+                nome: "Bitrem lonado",
+                descricao: "4 eixos 12400 + 12400 deslizante",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/bitrem_lonado_4_eixos_12400+12400_deslizante/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/bitrem_lonado_4_eixos_12400+12400_deslizante/img2.png",
+               "..//images/furgao_lonado/furgao_lonado/bitrem_lonado_4_eixos_12400+12400_deslizante/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/bitrem_lonado_4_eixos_12400+12400_deslizante/img4.png",],
                 especificacoes: [],
-                manual: ""
-            }
+                manual: "..//manuais/furgao_lonado.pdf"
+            },
+
+            {
+                id: "bitremlonado12400_2",
+                nome: "Bitrem lonado",
+                descricao: "6 eixos 12400 deslizante",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/bitrenzao_furgao_lonado_6_eixos_12400_deslizante/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/bitrenzao_furgao_lonado_6_eixos_12400_deslizante/img2.png",
+                "..//images/furgao_lonado/furgao_lonado/bitrenzao_furgao_lonado_6_eixos_12400_deslizante/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/bitrenzao_furgao_lonado_6_eixos_12400_deslizante/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_lonado.pdf"
+            },
+
+            {
+                id: "rodotremlonado",
+                nome: "Rodotrem lonado",
+                descricao: "6 eixos 12400 + 12400 5º roda",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/rodotrem_lonado__6_eixos_12400+12400_5a_roda/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/rodotrem_lonado__6_eixos_12400+12400_5a_roda/img2.png",
+                "..//images/furgao_lonado/furgao_lonado/rodotrem_lonado__6_eixos_12400+12400_5a_roda/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/rodotrem_lonado__6_eixos_12400+12400_5a_roda/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_lonado.pdf"
+            },
+
+            {
+                id: "semirreboque15350",
+                nome: "Semirreboque furgão lonado",
+                descricao: "3 eixos juntos 15350",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_3_eixos_juntos_15350/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_3_eixos_juntos_15350/img2.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_3_eixos_juntos_15350/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_3_eixos_juntos_15350/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_lonado.pdf"
+            },
+
+            {
+                id: "semirreboque15350_2",
+                nome: "Semirreboque furgão lonado",
+                descricao: "4 eixos 15350",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_4_eixos_15350/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_4_eixos_15350/img2.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_4_eixos_15350/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_furgao_lonado_4_eixos_15350/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_lonado.pdf"
+            },
+
+              {
+                id: "semirreboque11500",
+                nome: "Semirreboque furgão lonado",
+                descricao: "2 eixos distanciados 11500",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_2_eixos_distanciados_11500/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_2_eixos_distanciados_11500/img2.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_2_eixos_distanciados_11500/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_2_eixos_distanciados_11500/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_lonado.pdf"
+            },
+
+            {
+                id: "semirreboque15350",
+                nome: "Semirreboque furgão lonado",
+                descricao: "3 eixos distanciados 15350",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_3_eixos_distanciados_15350/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_3_eixos_distanciados_15350/img2.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_3_eixos_distanciados_15350/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_3_eixos_distanciados_15350/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_lonado.pdf"
+            },
+
+            {
+                id: "semirreboquemisto",
+                nome: "Semirreboque furgão lonado",
+                descricao: "4 eixos mistos bebideiro com porta",
+                imagens: ["..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_4_eixos_mistos_15300_bebideiro_com_porta/img1.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_4_eixos_mistos_15300_bebideiro_com_porta/img2.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_4_eixos_mistos_15300_bebideiro_com_porta/img3.png",
+                "..//images/furgao_lonado/furgao_lonado/semirreboque_lonado_4_eixos_mistos_15300_bebideiro_com_porta/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_lonado.pdf"
+            }            
         ]
     },
 
