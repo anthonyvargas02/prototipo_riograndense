@@ -477,7 +477,7 @@ const produtos = {
             {
                 id: "bitremconteiner3eixo",
                 nome: "Bitrem porta contêiner",
-                descricao: "3 eixo 4P 20 pés",
+                descricao: "03 eixos 4P 20 pés",
                 imagens: ["..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_4p_20_pes/img1.png",
                     "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_4p_20_pes/img2.png",
                     "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_4p_20_pes/img3.png",
@@ -489,7 +489,7 @@ const produtos = {
             {
                 id: "bitremconteiner3eixofixa",
                 nome: "Bitrem porta contêiner",
-                descricao: "3 eixo 12P 40 pés plataforma fixa",
+                descricao: "03 eixos 12P 40 pés plataforma fixa",
                 imagens: ["..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_12p_40_pes_plat_fixa/img1.png",
                     "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_12p_40_pes_plat_fixa/img2.png",
                     "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_12p_40_pes_plat_fixa/img3.png",
@@ -505,10 +505,25 @@ const produtos = {
         descricao: "Implementos destinados ao transporte de cargas florestais.",
         modelos: [
              {
-                id: "",
-                nome: "",
-                descricao: "",
-                imagens: [],
+                id: "bitremflorestal",
+                nome: "Bitrem florestal",
+                descricao: "Plano 04 eixos 7500 + 7500 04 fueiros",
+                imagens: ["..//images/florestal/florestal/bitrem_florestal_plano_4_eixos_7500+7500_4_fueiros/img1.png",
+                    "..//images/florestal/florestal/bitrem_florestal_plano_4_eixos_7500+7500_4_fueiros/img2.png",
+                    "..//images/florestal/florestal/bitrem_florestal_plano_4_eixos_7500+7500_4_fueiros/img3.png",
+                    "..//images/florestal/florestal/bitrem_florestal_plano_4_eixos_7500+7500_4_fueiros/img4.png"],
+                especificacoes: [],
+                manual: ""
+            },
+
+            {
+                id: "bitremflorestal6eixos",
+                nome: "Tritrem florestal",
+                descricao: "06 eixos 03 fueiros",
+                imagens: ["..//images/florestal/florestal/tritrem_florestal_6_eixos_03_fueiros/img1.png",
+                    "..//images/florestal/florestal/tritrem_florestal_6_eixos_03_fueiros/img2.png",
+                    "..//images/florestal/florestal/tritrem_florestal_6_eixos_03_fueiros/img3.png",
+                    "..//images/florestal/florestal/tritrem_florestal_6_eixos_03_fueiros/img4.png"],
                 especificacoes: [],
                 manual: ""
             }
