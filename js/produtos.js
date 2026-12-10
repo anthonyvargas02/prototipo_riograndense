@@ -4,8 +4,8 @@ const produtos = {
         descricao: "Implementos basculantes para diferentes aplicações no transporte.",
         modelos: [
             {
-                id: "rodotrem-avant-5-roda",
-                nome: "Rodotrem Basculante Avant",
+                id: "rodotrem avant roda",
+                nome: "Rodotrem Basculante",
                 descricao: "Engate 5ª roda — 06 eixos 6x4",
                 imagens: ["../images/basculante/basculante/rodotrem_basculante_eng_5_roda_06_eixos_6x4/img1.png",
                     "../images/basculante/basculante/rodotrem_basculante_eng_5_roda_06_eixos_6x4/img2.png",
@@ -16,76 +16,83 @@ const produtos = {
             },
             {
                 id: "rodotrem-avant-engate-esferico",
-                nome: "Rodotrem Basculante Avant",
-                descricao: "Engate esférico — 06 eixos 6x4",
-                imagens: [],
+                nome: "Rodotrem Basculante",
+                descricao: "03 eixos distanciados 30m³",
+                imagens: ["../images/basculante/basculante/semirreboque_basculante_3_eixos_distanciados_30m3/img1.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_distanciados_30m3/img2.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_distanciados_30m3/img3.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_distanciados_30m3/img4.png"],
                 especificacoes: [],
                 manual: "..//manuais/basculante.pdf"
             },
             {
                 id: "semirreboque-distanciados",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "03 eixos distanciados (1+1+1) — 6x2",
-                imagens: [],
+                nome: "Semirreboque Basculante",
+                descricao: "03 eixos juntos 30m³ ",
+                imagens: [ "../images/basculante/basculante/semirreboque_basculante_3_eixos_junto_30m3/img1.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_junto_30m3/img2.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_junto_30m3/img3.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_junto_30m3/img4.png"],
                 especificacoes: [],
                 manual: "..//manuais/basculante.pdf"
             },
             {
                 id: "semirreboque-1-2",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "03 eixos (1+2) — 4x2",
-                imagens: [],
+                nome: "Semirreboque Basculante",
+                descricao: "03 eixos juntos 45m³ 6X2",
+                imagens: [ "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_45m3_6x2/img1.png",
+                     "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_45m3_6x2/img2.png",
+                      "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_45m3_6x2/img3.png",
+                       "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_45m3_6x2/img4.png" ],
                 especificacoes: [],
                 manual: "..//manuais/basculante.pdf"
             },
             {
                 id: "semirreboque-curta",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "03 eixos juntos curta — 6x2",
-                imagens: [],
+                nome: "Semirreboque Basculante",
+                descricao: "03 eixos juntos 65m³ 6X2",
+                imagens: [ "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_65m3_6x2/img1.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_65m3_6x2/img2.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_65m3_6x2/img3.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_juntos_65m3_6x2/img4.png"],
                 especificacoes: [],
                 manual: "..//manuais/basculante.pdf"
             },
             {
                 id: "semirreboque-lixeira",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "03 eixos juntos lixeira — 6x2",
-                imagens: [],
+                nome: "Semirreboque Basculante",
+                descricao: "03 eixos mistos 30m³ ",
+                imagens: ["../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3/img1.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3/img2.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3/img3.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3/img4.png"],
                 especificacoes: [],
                 manual: "..//manuais/basculante.pdf"
             },
             {
                 id: "semirreboque-longa",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "03 eixos juntos longa — 6x2",
-                imagens: [],
+                nome: "Semirreboque Basculante",
+                descricao: "03 eixos mistos 30m³ 4X202",
+                imagens: ["../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3_4x202/img1.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3_4x202/img2.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3_4x202/img3.png",
+                    "../images/basculante/basculante/semirreboque_basculante_3_eixos_mistos_30m3_4x202/img4.png",],
                 especificacoes: [],
                 manual: "..//manuais/basculante.pdf"
             },
             {
                 id: "semirreboque-3-eixos",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "03 eixos juntos — 6x2",
-                imagens: [],
+                nome: "Semirreboque Basculante",
+                descricao: "04 eixos 55m³",
+                imagens: ["../images/basculante/basculante/semirreboque_basculante_4_eixos_55m3/img1.png",
+                    "../images/basculante/basculante/semirreboque_basculante_4_eixos_55m3/img2.png",
+                    "../images/basculante/basculante/semirreboque_basculante_4_eixos_55m3/img3.png",
+                    "../images/basculante/basculante/semirreboque_basculante_4_eixos_55m3/img4.png"
+                ],
                 especificacoes: [],
                 manual: "..//manuais/basculante.pdf"
             },
-            {
-                id: "semirreboque-frontal-inclinado",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "Frontal inclinado — 04 eixos (1+3) 6x2",
-                imagens: [],
-                especificacoes: [],
-                manual: "..//manuais/basculante.pdf"
-            },
-            {
-                id: "semirreboque-frontal-reto",
-                nome: "Semirreboque Basculante Avant",
-                descricao: "Frontal reto — 04 eixos (1+3) 6x2",
-                imagens: [],
-                especificacoes: [],
-                manual: "..//manuais/basculante.pdf"
-            }
+        
         ]
     },
 
@@ -94,12 +101,99 @@ const produtos = {
         descricao: "Implementos para transporte de cargas agrícolas e granel.",
         modelos: [
             {
-                id: "",
-                nome: "",
-                descricao: "",
-                imagens: [],
+                id: "bitrem7500",
+                nome: "Britem Graneleira",
+                descricao: "06 eixos 7500 7500",
+                imagens: ["..//images/graneleiro/graneleira/bitrem_graneleiro_3_eixos_7500_7500/img1.png",
+                    "..//images/graneleiro/graneleira/bitrem_graneleiro_3_eixos_7500_7500/img2.png",
+                    "..//images/graneleiro/graneleira/bitrem_graneleiro_3_eixos_7500_7500/img3.png",
+                    "..//images/graneleiro/graneleira/bitrem_graneleiro_3_eixos_7500_7500/img4.png"],
                 especificacoes: [],
-                manual: ""
+                manual: "..//manuais/graneleira.pdf"
+            },
+
+            {
+                id: "bitrem12500",
+                nome: "Britem Graneleira",
+                descricao: "06 eixos 12500 + 12500",
+                imagens: ["..//images/graneleiro/graneleira/bitrenzao_graneleira__6_eixos_12500+12500/img1.png",
+                    "..//images/graneleiro/graneleira/bitrenzao_graneleira__6_eixos_12500+12500/img2.png",
+                    "..//images/graneleiro/graneleira/bitrenzao_graneleira__6_eixos_12500+12500/img3.png",
+                    "..//images/graneleiro/graneleira/bitrenzao_graneleira__6_eixos_12500+12500/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/graneleira.pdf"
+            },
+
+             {
+                id: "rodotrem9400",
+                nome: "Rodotrem Graneleira",
+                descricao: "06 eixos 9400 + 9400 eng 5º roda",
+                imagens: ["..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_5a_roda/img1.png",
+                    "..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_5a_roda/img2.png",
+                    "..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_5a_roda/img3.png",
+                    "..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_5a_roda/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/graneleira.pdf"
+            },
+
+              {
+                id: "rodotrem9400_2",
+                nome: "Rodotrem Graneleira",
+                descricao: "06 eixos 9400 + 9400 eng esférico",
+                imagens: ["..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_enferico/img1.png",
+                    "..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_enferico/img2.png",
+                    "..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_enferico/img3.png",
+                    "..//images/graneleiro/graneleira/rodotrem_graneleira_6_eixos_9400+9400_eng_enferico/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/graneleira.pdf"
+            },
+
+            {
+                id: "semirreboque11500",
+                nome: "Semirreboque Graneleira",
+                descricao: "02 eixos distanciados 11500 6x2",
+                imagens: ["..//images/graneleiro/graneleira/semirreboque_graneleira_2_eixos_distanciados_11500 6x2/img1.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_2_eixos_distanciados_11500 6x2/img2.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_2_eixos_distanciados_11500 6x2/img3.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_2_eixos_distanciados_11500 6x2/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/graneleira.pdf"
+            },
+
+            {
+                id: "semirreboque13500",
+                nome: "Semirreboque Graneleira",
+                descricao: "03 eixos distanciados 13500",
+                imagens: ["..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_distanciados_13500/img1.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_distanciados_13500/img2.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_distanciados_13500/img3.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_distanciados_13500/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/graneleira.pdf"
+            },
+
+            {
+                id: "semirreboque13500_6x2",
+                nome: "Semirreboque Graneleira",
+                descricao: "03 eixos distanciados 13500 6X2",
+                imagens: ["..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_juntos_13500_6x2/img1.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_juntos_13500_6x2/img2.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_juntos_13500_6x2/img3.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_3_eixos_juntos_13500_6x2/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/graneleira.pdf"
+            },
+
+            {
+                id: "semirreboque13500_2",
+                nome: "Semirreboque Graneleira",
+                descricao: "04 eixos 13500",
+                imagens: ["..//images/graneleiro/graneleira/semirreboque_graneleira_4_eixos_13500/img1.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_4_eixos_13500/img2.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_4_eixos_13500/img3.png",
+                    "..//images/graneleiro/graneleira/semirreboque_graneleira_4_eixos_13500/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/graneleira.pdf"
             }
         ]
     },
@@ -109,13 +203,77 @@ const produtos = {
         descricao: "Implementos tanque para transporte de líquidos.",
         modelos: [
              {
-                id: "",
-                nome: "",
-                descricao: "",
-                imagens: [],
+                id: "tanque22000l",
+                nome: "Bitrem tanque",
+                descricao: "04 eixos 22000L + 24000L",
+                imagens: ["..//images/tanque/tanque/bitrem_tanque_4_eixos_22000L+24000L/img1.png",
+                    "..//images/tanque/tanque/bitrem_tanque_4_eixos_22000L+24000L/img2.png",
+                    "..//images/tanque/tanque/bitrem_tanque_4_eixos_22000L+24000L/img3.png",
+                    "..//images/tanque/tanque/bitrem_tanque_4_eixos_22000L+24000L/img4.png"],
                 especificacoes: [],
-                manual: ""
+                manual: "..//manuais/tanque.pdf"
+            },
+
+            {
+                id: "tanque27000l",
+                nome: "Bitrem tanque",
+                descricao: "27000L + 35000L",
+                imagens: ["..//images/tanque/tanque/bitrenzao_tanque_27000L+35000L/img1.png",
+                    "..//images/tanque/tanque/bitrenzao_tanque_27000L+35000L/img2.png",
+                    "..//images/tanque/tanque/bitrenzao_tanque_27000L+35000L/img3.png",
+                    "..//images/tanque/tanque/bitrenzao_tanque_27000L+35000L/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/tanque.pdf"
+            },
+
+            {
+                id: "tanque30000L",
+                nome: "Semirreboque tanque",
+                descricao: "03 eixos 30000L",
+                imagens: ["..//images/tanque/tanque/semirreboque_tanque_3_eixo_30000L/img1.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_3_eixo_30000L/img2.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_3_eixo_30000L/img3.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_3_eixo_30000L/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/tanque.pdf"
+            },
+
+            {
+                id: "tanque35000L",
+                nome: "Semirreboque tanque",
+                descricao: "03 eixos 35000L",
+                imagens: ["..//images/tanque/tanque/semirreboque_tanque_3_eixos_35000L/img1.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_3_eixos_35000L/img2.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_3_eixos_35000L/img3.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_3_eixos_35000L/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/tanque.pdf"
+            },
+
+            {
+                id: "tanque4_eixos 50000L",
+                nome: "Semirreboque tanque",
+                descricao: "04 eixos 50000L",
+                imagens: ["..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L/img1.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L/img2.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L/img3.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/tanque.pdf"
+            },
+
+            {
+                id: "tanque4_eixos_comp 50000L",
+                nome: "Semirreboque tanque",
+                descricao: "04 eixos 50000L compartimentado",
+                imagens: ["..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L_compartimentado/img1.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L_compartimentado/img2.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L_compartimentado/img3.png",
+                    "..//images/tanque/tanque/semirreboque_tanque_4_eixos_50000L_compartimentado/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/tanque.pdf"
             }
+
         ]
     },
 
