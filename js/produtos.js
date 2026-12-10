@@ -463,12 +463,39 @@ const produtos = {
         descricao: "Implementos destinados ao transporte de contêineres.",
         modelos: [
              {
-                id: "",
-                nome: "",
-                descricao: "",
-                imagens: [],
+                id: "bitremconteiner",
+                nome: "Bitrem porta contêiner",
+                descricao: "12P + 12P deslizante",
+                imagens: ["..//images/porta_conteiner/porta_conteiner/bitrenzao_porta_conteiner_12p+12p_deslizante/img1.png",
+                    "..//images/porta_conteiner/porta_conteiner/bitrenzao_porta_conteiner_12p+12p_deslizante/img2.png",
+                    "..//images/porta_conteiner/porta_conteiner/bitrenzao_porta_conteiner_12p+12p_deslizante/img3.png",
+                    "..//images/porta_conteiner/porta_conteiner/bitrenzao_porta_conteiner_12p+12p_deslizante/img4.png"],
                 especificacoes: [],
-                manual: ""
+                manual: "..//manuais/porta_conteiner.pdf"
+            },
+
+            {
+                id: "bitremconteiner3eixo",
+                nome: "Bitrem porta contêiner",
+                descricao: "3 eixo 4P 20 pés",
+                imagens: ["..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_4p_20_pes/img1.png",
+                    "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_4p_20_pes/img2.png",
+                    "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_4p_20_pes/img3.png",
+                    "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_4p_20_pes/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/porta_conteiner.pdf"
+            },
+
+            {
+                id: "bitremconteiner3eixofixa",
+                nome: "Bitrem porta contêiner",
+                descricao: "3 eixo 12P 40 pés plataforma fixa",
+                imagens: ["..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_12p_40_pes_plat_fixa/img1.png",
+                    "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_12p_40_pes_plat_fixa/img2.png",
+                    "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_12p_40_pes_plat_fixa/img3.png",
+                    "..//images/porta_conteiner/porta_conteiner/semirreboque_porta_conteiner_3_eixos_12p_40_pes_plat_fixa/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/porta_conteiner.pdf"
             }
         ]
     },
