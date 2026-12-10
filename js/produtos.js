@@ -384,12 +384,76 @@ const produtos = {
         descricao: "Implementos para transporte com estrutura e fechamento em alumínio.",
         modelos: [
              {
-                id: "",
-                nome: "",
-                descricao: "",
-                imagens: [],
+                id: "bitremaluminio12400",
+                nome: "Bitrem furgão alumínio",
+                descricao: "06 eixos 12400 + 12400 deslizante",
+                imagens: ["..//images/furgao_aluminio/furgao_aluminio/bitrenzao_aluminio_6_eixos_12400+12400_deslizante/img1.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_aluminio_6_eixos_12400+12400_deslizante/img2.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_aluminio_6_eixos_12400+12400_deslizante/img3.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_aluminio_6_eixos_12400+12400_deslizante/img4.png"
+                ],
                 especificacoes: [],
-                manual: ""
+                manual: "..//manuais/furgao_aluminio.pdf"
+            },
+
+              {
+                id: "bitremaluminio12400_2",
+                nome: "Bitrem furgão alumínio",
+                descricao: "04 eixos 12400 + 1200 deslizante",
+                imagens: ["..//images/furgao_aluminio/furgao_aluminio/bitrenzao_fugao_aluminio_4_eixos_12400+1200_deslizante/img1.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_fugao_aluminio_4_eixos_12400+1200_deslizante/img2.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_fugao_aluminio_4_eixos_12400+1200_deslizante/img3.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_fugao_aluminio_4_eixos_12400+1200_deslizante/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_aluminio.pdf"
+            },
+
+            {
+                id: "bitremaluminio12400_3",
+                nome: "Bitrem furgão alumínio",
+                descricao: "06 eixos 12400 + 12400 deslizante",
+                imagens: ["..//images/furgao_aluminio/furgao_aluminio/bitrenzao_furgao_aluminio_6_eixos_12400+12400_deslizante/img1.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_furgao_aluminio_6_eixos_12400+12400_deslizante/img2.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_furgao_aluminio_6_eixos_12400+12400_deslizante/img3.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/bitrenzao_furgao_aluminio_6_eixos_12400+12400_deslizante/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_aluminio.pdf"
+            },
+
+            {
+                id: "bitremaluminio2eixos",
+                nome: "Bitrem furgão alumínio",
+                descricao: "02 eixos 15350 distanciados",
+                imagens: ["..//images/furgao_aluminio/furgao_aluminio/furgao_aluminio_2_eixos_distanciados_15350/img1.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/furgao_aluminio_2_eixos_distanciados_15350/img2.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/furgao_aluminio_2_eixos_distanciados_15350/img3.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/furgao_aluminio_2_eixos_distanciados_15350/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_aluminio.pdf"
+            },
+
+            {
+                id: "bitremaluminio3eixos",
+                nome: "Bitrem furgão alumínio",
+                descricao: "03 eixos 15350",
+                imagens: ["..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_15350/img1.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_15350/img2.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_15350/img3.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_15350/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_aluminio.pdf"
+            },
+
+            {
+                id: "bitremaluminio3eixos_2",
+                nome: "Bitrem furgão alumínio",
+                descricao: "03 eixos 15350 distanciados",
+                imagens: ["..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_distanciados_15350/img1.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_distanciados_15350/img2.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_distanciados_15350/img3.png",
+                    "..//images/furgao_aluminio/furgao_aluminio/semirreboque_furgao_aluminio_3_eixos_distanciados_15350/img4.png"],
+                especificacoes: [],
+                manual: "..//manuais/furgao_aluminio.pdf"
             }
         ]
     },
