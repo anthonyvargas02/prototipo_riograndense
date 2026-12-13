@@ -1,5 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-
     const params = new URLSearchParams(window.location.search);
     const categoriaId = params.get("categoria");
 
@@ -16,12 +15,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!categoria) {
 
         catalogTitle.textContent = "Categoria não encontrada";
-
-        catalogDescription.textContent =
-            "Não foi possível encontrar essa categoria.";
-
+        catalogDescription.textContent = "Não foi possível encontrar essa categoria.";
         catalogModels.innerHTML = "";
-
         catalogEmpty.hidden = false;
 
         return;
@@ -32,8 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.title = `${categoria.titulo} | Riograndense Implementos`;
 
-    catalogCount.textContent =
-        `${categoria.modelos.length} modelo(s)`;
+    catalogCount.textContent = `${categoria.modelos.length} modelo(s)`;
 
     if (!categoria.modelos.length) {
 
@@ -87,27 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     /* =========================
-       ABRIR DETALHES
-    ========================= */
-
-    catalogModels.addEventListener("click", event => {
-
-        const button = event.target.closest("[data-model]");
-
-        if (!button) return;
-
-        const modelo = categoria.modelos.find(
-            item => item.id === button.dataset.model
-        );
-
-        if (!modelo) return;
-
-        abrirModelo(modelo);
-
-    });
-
-    /* =========================
-       GALERIA
+       GALERIA E IMAGENS
     ========================= */
 
     let imagemAtual = 0;
@@ -116,6 +90,95 @@ document.addEventListener("DOMContentLoaded", () => {
     const mainImage = document.getElementById("model-main-image");
     const thumbnails = document.getElementById("model-thumbnails");
 
+    const imageContainer = document.querySelector(".model-image-container");
+
+    /* =========================
+       ZOOM COM LUPA
+    ========================= */
+
+    const zoomLens = document.createElement("div");
+
+    zoomLens.classList.add("image-zoom-lens");
+
+    imageContainer.appendChild(zoomLens);
+
+    const zoomLevel = 2.5;
+
+    function configurarZoom() {
+
+        if (!mainImage.src || !mainImage.naturalWidth) {
+            zoomLens.style.display = "none";
+            return;
+        }
+
+        zoomLens.style.backgroundImage = `url("${mainImage.src}")`;
+
+        const larguraImagem = mainImage.clientWidth;
+        const alturaImagem = mainImage.clientHeight;
+
+        zoomLens.style.backgroundSize = `
+            ${larguraImagem * zoomLevel}px
+            ${alturaImagem * zoomLevel}px
+        `;
+    }
+
+    function fecharZoom() {
+        zoomLens.style.display = "none";
+    }
+
+    imageContainer.addEventListener("mousemove", event => {
+
+        if (
+            window.matchMedia("(hover: none), (pointer: coarse)").matches ||
+            !mainImage.src
+        ) {
+            return;
+        }
+
+        const rect = imageContainer.getBoundingClientRect();
+
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        const larguraLupa = zoomLens.offsetWidth;
+        const alturaLupa = zoomLens.offsetHeight;
+
+        const posX = Math.max(
+            0,
+            Math.min(x - larguraLupa / 2, rect.width - larguraLupa)
+        );
+
+        const posY = Math.max(
+            0,
+            Math.min(y - alturaLupa / 2, rect.height - alturaLupa)
+        );
+
+        zoomLens.style.left = `${posX}px`;
+        zoomLens.style.top = `${posY}px`;
+
+        const porcentagemX = x / rect.width;
+        const porcentagemY = y / rect.height;
+
+        const larguraFundo = mainImage.clientWidth * zoomLevel;
+        const alturaFundo = mainImage.clientHeight * zoomLevel;
+
+        zoomLens.style.backgroundPosition = `
+            ${-(porcentagemX * larguraFundo - larguraLupa / 2)}px
+            ${-(porcentagemY * alturaFundo - alturaLupa / 2)}px
+        `;
+
+        zoomLens.style.display = "block";
+
+    });
+
+    imageContainer.addEventListener("mouseleave", fecharZoom);
+
+    mainImage.addEventListener("load", configurarZoom);
+
+    /* =========================
+       ATUALIZAR IMAGEM
+    ========================= */
+
     function atualizarImagem(index) {
 
         if (!imagensModelo.length) return;
@@ -123,10 +186,14 @@ document.addEventListener("DOMContentLoaded", () => {
         imagemAtual =
             (index + imagensModelo.length) % imagensModelo.length;
 
+        fecharZoom();
+
         mainImage.src = imagensModelo[imagemAtual];
 
         mainImage.alt =
             `${document.getElementById("model-title").textContent} - imagem ${imagemAtual + 1}`;
+
+        configurarZoom();
 
         thumbnails.innerHTML = "";
 
@@ -136,6 +203,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             thumb.src = imagem;
             thumb.className = "model-thumbnail";
+            thumb.alt = `Imagem ${i + 1}`;
 
             if (i === imagemAtual) {
                 thumb.classList.add("active");
@@ -150,6 +218,10 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
     }
+
+    /* =========================
+       SETAS DA GALERIA
+    ========================= */
 
     document.querySelector(".model-image-prev")
         .addEventListener("click", () => {
@@ -220,6 +292,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         imagemAtual = 0;
 
+        fecharZoom();
+
         if (imagensModelo.length) {
 
             atualizarImagem(0);
@@ -245,13 +319,11 @@ document.addEventListener("DOMContentLoaded", () => {
         if (modelo.manual) {
 
             manualContainer.hidden = false;
-
             manualLink.href = modelo.manual;
 
         } else {
 
             manualContainer.hidden = true;
-
             manualLink.removeAttribute("href");
 
         }
@@ -271,13 +343,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-      /* =========================
+    /* =========================
        FECHAR MODAL
     ========================= */
 
     function fecharModal() {
 
         modal.classList.remove("active");
+
+        fecharZoom();
 
         document.body.style.overflow = "";
 
@@ -289,39 +363,58 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelector(".model-modal-backdrop")
         .addEventListener("click", fecharModal);
 
+   /* =========================
+   ABRIR DETALHES
+========================= */
+
+catalogModels.addEventListener("click", event => {
+
+    const card = event.target.closest(".catalog-card");
+
+    if (!card) return;
+
+    const button = card.querySelector("[data-model]");
+
+    if (!button) return;
+
+    const modelo = categoria.modelos.find(
+        item => item.id === button.dataset.model
+    );
+
+    if (!modelo) return;
+
+    abrirModelo(modelo);
+
+});
 
     /* =========================
        ATALHOS DO TECLADO
     ========================= */
 
-   document.addEventListener("keydown", event => {
+    document.addEventListener("keydown", event => {
 
-    if (event.key === "Escape") {
+        if (event.key === "Escape") {
 
-        // Se os detalhes estiverem abertos, fecha apenas o modal.
+            if (modal.classList.contains("active")) {
+                fecharModal();
+            } else {
+                window.location.href = "../index.html";
+            }
+
+        }
+
         if (modal.classList.contains("active")) {
-            fecharModal();
-        } 
-        
-        // Se estiver na lista de modelos, volta para a página inicial.
-        else {
-            window.location.href = "../index.html";
+
+            if (event.key === "ArrowRight") {
+                atualizarImagem(imagemAtual + 1);
+            }
+
+            if (event.key === "ArrowLeft") {
+                atualizarImagem(imagemAtual - 1);
+            }
+
         }
 
-    }
-
-    if (modal.classList.contains("active")) {
-
-        if (event.key === "ArrowRight") {
-            atualizarImagem(imagemAtual + 1);
-        }
-
-        if (event.key === "ArrowLeft") {
-            atualizarImagem(imagemAtual - 1);
-        }
-
-    }
+    });
 
 });
-});
- 
