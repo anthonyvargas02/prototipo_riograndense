@@ -513,7 +513,7 @@ const produtos = {
                     "..//images/florestal/florestal/bitrem_florestal_plano_4_eixos_7500+7500_4_fueiros/img3.png",
                     "..//images/florestal/florestal/bitrem_florestal_plano_4_eixos_7500+7500_4_fueiros/img4.png"],
                 especificacoes: [],
-                manual: ""
+                manual: "..//manuais/florestal.pdf"
             },
 
             {
@@ -525,7 +525,7 @@ const produtos = {
                     "..//images/florestal/florestal/tritrem_florestal_6_eixos_03_fueiros/img3.png",
                     "..//images/florestal/florestal/tritrem_florestal_6_eixos_03_fueiros/img4.png"],
                 especificacoes: [],
-                manual: ""
+                manual: "..//manuais/florestal.pdf"
             }
         ]
     },
@@ -535,12 +535,68 @@ const produtos = {
         descricao: "Implementos destinados ao transporte de máquinas e cargas especiais.",
         modelos: [
              {
-                id: "",
-                nome: "",
-                descricao: "",
-                imagens: [],
+                id: "roboquedolly",
+                nome: "Reboque carrega tudo dolly",
+                descricao: "Dolly 2 eixos",
+                imagens: ["..//images/carrega_tudo/carrega_tudo/reboque_dolly_carrega_tudo_2_eixos/img1.png",
+                    "..//images/carrega_tudo/carrega_tudo/reboque_dolly_carrega_tudo_2_eixos/img2.png",
+                    "..//images/carrega_tudo/carrega_tudo/reboque_dolly_carrega_tudo_2_eixos/img3.png",
+                    "..//images/carrega_tudo/carrega_tudo/reboque_dolly_carrega_tudo_2_eixos/img4.png"
+                ],
                 especificacoes: [],
-                manual: ""
+                manual: "..//manuais/carrega_tudo.pdf"
+            },
+
+            {
+                id: "roboquedolly03eixos",
+                nome: "Reboque carrega tudo",
+                descricao: "03 eixos 7000X3000 rebaixado",
+                imagens: ["..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000_x3000_plano/img1.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000_x3000_plano/img2.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000_x3000_plano/img3.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000_x3000_plano/img4.png"
+                ],
+                especificacoes: [],
+                manual: "..//manuais/carrega_tudo.pdf"
+            },
+
+            {
+                id: "roboquerebaixado",
+                nome: "Reboque carrega tudo",
+                descricao: "03 eixos 7000X3000 rebaixado",
+                imagens: ["..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000x3000_rebaixado/img1.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000x3000_rebaixado/img2.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000x3000_rebaixado/img3.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_3_eixos_7000x3000_rebaixado/img4.png"
+                ],
+                especificacoes: [],
+                manual: "..//manuais/carrega_tudo.pdf"
+            },
+
+            {
+                id: "roboquecolheita",
+                nome: "Reboque carrega tudo",
+                descricao: "04 eixos junto colheitadeira",
+                imagens: ["..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_colheitadeira/img1.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_colheitadeira/img2.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_colheitadeira/img3.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_colheitadeira/img4.png"
+                ],
+                especificacoes: [],
+                manual: "..//manuais/carrega_tudo.pdf"
+            },
+
+            {
+                id: "roboquepescoco",
+                nome: "Reboque carrega tudo",
+                descricao: "04 eixos junto pescoço removível",
+                imagens: ["..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_pescoco_removivel/img1.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_pescoco_removivel/img2.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_pescoco_removivel/img3.png",
+                    "..//images/carrega_tudo/carrega_tudo/semirreboque_carrega_tudo_4_eixos_juntos_pescoco_removivel/img4.png"
+                ],
+                especificacoes: [],
+                manual: "..//manuais/carrega_tudo.pdf"
             }
         ]
     }
