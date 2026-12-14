@@ -93,6 +93,275 @@ document.addEventListener("DOMContentLoaded", () => {
     const imageContainer = document.querySelector(".model-image-container");
 
     /* =========================
+   VISUALIZAÇÃO EM TELA CHEIA
+========================= */
+
+const lightbox = document.createElement("div");
+
+lightbox.className = "image-lightbox";
+
+lightbox.innerHTML = `
+    <button class="lightbox-close" aria-label="Fechar">&times;</button>
+
+    <button class="lightbox-prev" aria-label="Imagem anterior">‹</button>
+
+    <img class="lightbox-image" src="" alt="">
+
+    <button class="lightbox-next" aria-label="Próxima imagem">›</button>
+
+    <div class="lightbox-counter"></div>
+`;
+
+document.body.appendChild(lightbox);
+
+const lightboxImage = lightbox.querySelector(".lightbox-image");
+const lightboxCounter = lightbox.querySelector(".lightbox-counter");
+
+let lightboxAberto = false;
+
+let escalaImagem = 1;
+let posicaoX = 0;
+let posicaoY = 0;
+
+let pontosToque = new Map();
+let distanciaInicial = 0;
+let escalaInicial = 1;
+
+let toqueInicialX = 0;
+let toqueInicialY = 0;
+
+function atualizarTransformacao() {
+
+    lightboxImage.style.transform =
+        `translate(${posicaoX}px, ${posicaoY}px) scale(${escalaImagem})`;
+
+}
+
+function resetarZoom() {
+
+    escalaImagem = 1;
+    posicaoX = 0;
+    posicaoY = 0;
+
+    atualizarTransformacao();
+
+}
+
+function abrirLightbox() {
+
+    if (!imagensModelo.length) return;
+
+    if (!window.matchMedia("(hover: none), (pointer: coarse)").matches) {
+        return;
+    }
+
+    lightboxAberto = true;
+
+    resetarZoom();
+
+    atualizarLightbox();
+
+    lightbox.classList.add("active");
+
+}
+
+function fecharLightbox() {
+
+    lightbox.classList.remove("active");
+
+    lightboxAberto = false;
+
+    pontosToque.clear();
+
+    resetarZoom();
+
+}
+
+function atualizarLightbox() {
+
+    lightboxImage.src = imagensModelo[imagemAtual];
+
+    lightboxImage.alt = mainImage.alt;
+
+    lightboxCounter.textContent =
+        `${imagemAtual + 1} / ${imagensModelo.length}`;
+
+}
+
+function navegarLightbox(direcao) {
+
+    atualizarImagem(imagemAtual + direcao);
+
+    resetarZoom();
+
+}
+
+/* =========================
+   EVENTOS DO LIGHTBOX
+========================= */
+
+// Abrir ao tocar na imagem principal
+mainImage.addEventListener("click", abrirLightbox);
+
+// Fechar
+lightbox.querySelector(".lightbox-close")
+    .addEventListener("click", fecharLightbox);
+
+// Navegação pelas setas
+lightbox.querySelector(".lightbox-prev")
+    .addEventListener("click", () => navegarLightbox(-1));
+
+lightbox.querySelector(".lightbox-next")
+    .addEventListener("click", () => navegarLightbox(1));
+
+// Fechar ao tocar no fundo
+lightbox.addEventListener("click", event => {
+
+    if (event.target === lightbox) {
+        fecharLightbox();
+    }
+
+});
+
+// Controle de zoom e movimentação
+lightboxImage.addEventListener("pointerdown", event => {
+
+    event.preventDefault();
+
+    lightboxImage.setPointerCapture(event.pointerId);
+
+    pontosToque.set(event.pointerId, {
+        x: event.clientX,
+        y: event.clientY
+    });
+
+    if (pontosToque.size === 1) {
+
+        toqueInicialX = event.clientX;
+        toqueInicialY = event.clientY;
+
+    }
+
+    if (pontosToque.size === 2) {
+
+        const pontos = [...pontosToque.values()];
+
+        distanciaInicial = Math.hypot(
+            pontos[0].x - pontos[1].x,
+            pontos[0].y - pontos[1].y
+        );
+
+        escalaInicial = escalaImagem;
+
+    }
+
+});
+
+lightboxImage.addEventListener("pointermove", event => {
+
+    if (!pontosToque.has(event.pointerId)) return;
+
+    const pontoAnterior = pontosToque.get(event.pointerId);
+
+    const deslocamentoX = event.clientX - pontoAnterior.x;
+    const deslocamentoY = event.clientY - pontoAnterior.y;
+
+    pontosToque.set(event.pointerId, {
+        x: event.clientX,
+        y: event.clientY
+    });
+
+    // Zoom com dois dedos
+    if (pontosToque.size === 2) {
+
+        const pontos = [...pontosToque.values()];
+
+        const distanciaAtual = Math.hypot(
+            pontos[0].x - pontos[1].x,
+            pontos[0].y - pontos[1].y
+        );
+
+        if (distanciaInicial > 0) {
+
+            escalaImagem = Math.min(
+                4,
+                Math.max(
+                    1,
+                    escalaInicial * distanciaAtual / distanciaInicial
+                )
+            );
+
+        }
+
+    }
+
+    // Movimentar imagem ampliada
+    else if (pontosToque.size === 1 && escalaImagem > 1) {
+
+        posicaoX += deslocamentoX;
+        posicaoY += deslocamentoY;
+
+    }
+
+    atualizarTransformacao();
+
+});
+
+function finalizarToque(event) {
+
+    if (!pontosToque.has(event.pointerId)) return;
+
+    pontosToque.delete(event.pointerId);
+
+    // Deslizar para trocar de imagem
+    if (pontosToque.size === 0 && escalaImagem === 1) {
+
+        const diferencaX = event.clientX - toqueInicialX;
+        const diferencaY = event.clientY - toqueInicialY;
+
+        if (
+            Math.abs(diferencaX) > 60 &&
+            Math.abs(diferencaX) > Math.abs(diferencaY)
+        ) {
+
+            navegarLightbox(diferencaX < 0 ? 1 : -1);
+
+        }
+
+    }
+
+    if (pontosToque.size === 1) {
+
+        const ponto = [...pontosToque.values()][0];
+
+        toqueInicialX = ponto.x;
+        toqueInicialY = ponto.y;
+
+    }
+
+}
+
+lightboxImage.addEventListener("pointerup", finalizarToque);
+lightboxImage.addEventListener("pointercancel", finalizarToque);
+
+// Duplo toque para ampliar ou retornar
+lightboxImage.addEventListener("dblclick", () => {
+
+    if (escalaImagem > 1) {
+
+        resetarZoom();
+
+    } else {
+
+        escalaImagem = 2;
+
+        atualizarTransformacao();
+
+    }
+
+});
+
+    /* =========================
        ZOOM COM LUPA
     ========================= */
 
@@ -185,6 +454,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         imagemAtual =
             (index + imagensModelo.length) % imagensModelo.length;
+
+            if (lightboxAberto) {
+    atualizarLightbox();
+    resetarZoom();
+}
 
         fecharZoom();
 
@@ -391,30 +665,37 @@ catalogModels.addEventListener("click", event => {
        ATALHOS DO TECLADO
     ========================= */
 
-    document.addEventListener("keydown", event => {
+document.addEventListener("keydown", event => {
 
-        if (event.key === "Escape") {
+    if (event.key === "Escape") {
 
-            if (modal.classList.contains("active")) {
-                fecharModal();
-            } else {
-                window.location.href = "../index.html";
-            }
+        if (lightboxAberto) {
 
-        }
+            fecharLightbox();
 
-        if (modal.classList.contains("active")) {
+        } else if (modal.classList.contains("active")) {
 
-            if (event.key === "ArrowRight") {
-                atualizarImagem(imagemAtual + 1);
-            }
+            fecharModal();
 
-            if (event.key === "ArrowLeft") {
-                atualizarImagem(imagemAtual - 1);
-            }
+        } else {
+
+            window.location.href = "../index.html";
 
         }
 
-    });
+    }
 
+    if (modal.classList.contains("active") && !lightboxAberto) {
+
+        if (event.key === "ArrowRight") {
+            atualizarImagem(imagemAtual + 1);
+        }
+
+        if (event.key === "ArrowLeft") {
+            atualizarImagem(imagemAtual - 1);
+        }
+
+    }
+
+});
 });
