@@ -370,7 +370,7 @@ h2 em {
 
 .product-image {
   position: relative;
-  height: 205px;
+  height: 245px;
   overflow: hidden;
   background: var(--pale);
 }
@@ -391,7 +391,7 @@ h2 em {
 }
 
 .product-info {
-  padding: 15px;
+  padding: 18px;
 }
 
 .product-card-link .product-info {
@@ -1372,7 +1372,7 @@ footer {
   }
 
   .product-image {
-    height: 155px;
+    height: 180px;
   }
 
  .product-card-link .product-info {
@@ -1440,7 +1440,7 @@ footer {
   }
 
   .product-image {
-    height: 205px;
+    height: 220px;
   }
 
   .product-info p {
